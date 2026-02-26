@@ -1,0 +1,52 @@
+{
+  "name": "CD ToDo & Notes",
+  "short_name": "CD ToDo",
+  "description": "Your personal task manager and notes app with cloud sync",
+  "start_url": "/cd-todo-pwa.html",
+  "display": "standalone",
+  "background_color": "#0d0c07",
+  "theme_color": "#f0b429",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "cd-app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "cd-app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Add Task",
+      "short_name": "New Task",
+      "description": "Create a new task",
+      "url": "/cd-todo-pwa.html",
+      "icons": [
+        {
+          "src": "cd-app-icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Add Note",
+      "short_name": "New Note",
+      "description": "Create a new note",
+      "url": "/cd-todo-pwa.html#notes",
+      "icons": [
+        {
+          "src": "cd-app-icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
